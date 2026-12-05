@@ -1,0 +1,26 @@
+{
+  "validUser": {
+    "username": "jackseo1@gmail.com",
+    "password": "Jack@123"
+  },
+  "invalidUsers": [
+    {
+      "testName": "wrong username and wrong password",
+      "username": "wrong_user",
+      "password": "Wrong@Pass1",
+      "expectedError": "Invalid username or password!"
+    },
+    {
+      "testName": "valid username with wrong password",
+      "username": "your_username",
+      "password": "Wrong@Pass2",
+      "expectedError": "Invalid username or password!"
+    },
+    {
+      "testName": "special characters in username",
+      "username": "@@##$$",
+      "password": "Test@1234",
+      "expectedError": "Invalid username or password!"
+    }
+  ]
+}
