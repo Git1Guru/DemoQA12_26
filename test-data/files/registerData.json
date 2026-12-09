@@ -1,0 +1,17 @@
+{
+    "user" :{
+    "firstName" : "jack",
+    "lastName" : "seo1",
+    "email" : "jack.seo1@example.com",
+    "gender" : "Male",
+    "mobile" : "9876543210",
+    "DOB" : "07 Decemeber 2026",   
+     "Subjects" : "Maths,English",
+    "Hobbies" : "Sports,Music",
+    "Pictures" : "test-data/files/Test cam-POCAM.pdf",
+    "Current_Address" : "Test",
+    "State" : "NCR",
+    "City" : "Delhi"            
+},
+    "expectedMessage" : "Thanks for submitting the form"
+    }
