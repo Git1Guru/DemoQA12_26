@@ -26,5 +26,5 @@ test ('verify successful Registration',async({page}) => {
 
   await expect(registerPage.successTitle).toHaveText(registerData.expectedMessage);
 
-    await page.screenshot({ path: 'screenshots/Registration1.png' });
+    await page.screenshot({ path: 'Screenshots/Registration1.png' });
 })
